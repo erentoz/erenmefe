@@ -4,7 +4,7 @@
 **Institution:** Istanbul Medipol University, Vocational School – Robotics and Artificial Intelligence  
 
 ## Group Members
-* Mehmet Efe GÖRGÜLÜ – VJ250009
+* Mehmet Efe GÖRGÜLÜ – VJ250001
 * Eren TOZ – VJ250009
 
 ## Project Overview
